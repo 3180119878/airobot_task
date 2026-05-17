@@ -1,0 +1,14 @@
+<launch>
+  <arg name="robot_name" default="go2_nav"/>
+  <arg name="base_frame" default="base_link"/>
+  <arg name="lidar_xyz" default="0.25 0 0.33"/>
+  <arg name="lidar_rpy" default="0 0 0"/>
+  <arg name="imu_xyz" default="0 0 0.12"/>
+  <arg name="imu_rpy" default="0 0 0"/>
+
+  <param name="robot_description"
+         command="$(find xacro)/xacro '$(find go2_nav_ros1)/urdf/go2_nav_base.urdf.xacro' robot_name:=$(arg robot_name) base_frame:=$(arg base_frame) lidar_xyz:='$(arg lidar_xyz)' lidar_rpy:='$(arg lidar_rpy)' imu_xyz:='$(arg imu_xyz)' imu_rpy:='$(arg imu_rpy)'"/>
+
+  <node pkg="robot_state_publisher" type="robot_state_publisher"
+        name="robot_state_publisher" output="screen"/>
+</launch>
