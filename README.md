@@ -1,6 +1,10 @@
+# airobot_task
+2026 机器人智能化作业
+
+
 # ROS1 Noetic Unitree Go2 Indoor Navigation Starter
 
-这是一个面向本科生的 ROS1 Noetic 入门包，用标准 ROS 导航接口完成室内建图、路径规划和自主导航。代码位于 `src/go2_nav_ros1`。
+这是一个面向本科生的 ROS1 Noetic 入门包（我的大作业），用标准 ROS 导航接口完成室内建图、路径规划和自主导航。代码位于 `src/go2_nav_ros1`。
 
 ## 1. 系统结构
 
