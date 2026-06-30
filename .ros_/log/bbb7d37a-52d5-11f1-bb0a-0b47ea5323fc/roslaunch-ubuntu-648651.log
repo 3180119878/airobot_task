@@ -1,0 +1,48 @@
+[roslaunch][INFO] 2026-05-18 09:22:15,758: Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+[roslaunch][INFO] 2026-05-18 09:22:15,768: Done checking log file disk usage. Usage is <1GB.
+[roslaunch][INFO] 2026-05-18 09:22:15,769: roslaunch starting with args ['/opt/ros/noetic/bin/roslaunch', 'go2_nav_ros1', 'fake_bringup.launch']
+[roslaunch][INFO] 2026-05-18 09:22:15,770: roslaunch env is environ({'SHELL': '/bin/bash', 'ROS_VERSION': '1', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/1837,unix/ubuntu:/tmp/.ICE-unix/1837', 'QT_ACCESSIBILITY': '1', 'COLORTERM': 'truecolor', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CONDA_EXE': '/home/heu401/miniconda2/bin/conda', '_CE_M': '', 'TIANRACER_STEERING_DIRECTION': 'normal', 'TIANRACER_THROTTLE_DIRECTION': 'normal', 'TIANRACER_LIDAR_MODEL': 'a2', 'PKG_CONFIG_PATH': '/home/heu401/nav_robot_car/devel/lib/pkgconfig:/opt/ros/noetic/lib/pkgconfig', 'ROS_PYTHON_VERSION': '3', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'TERMINATOR_UUID': 'urn:uuid:d6ab5870-5f9d-4aa9-8033-fe5082e8914c', 'XMODIFIERS': '@im=ibus', 'DESKTOP_SESSION': 'ubuntu', 'SSH_AGENT_PID': '1791', 'ROS_PACKAGE_PATH': '/home/heu401/nav_robot_car/src:/opt/ros/noetic/share', 'GTK_MODULES': 'gail:atk-bridge', 'ROSLISP_PACKAGE_DIRECTORIES': '/home/heu401/nav_robot_car/devel/share/common-lisp', 'PWD': '/home/heu401/nav_robot_car/src/go2_nav_ros1', 'XDG_SESSION_DESKTOP': 'ubuntu', 'LOGNAME': 'heu401', 'XDG_SESSION_TYPE': 'x11', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'WINDOWPATH': '2', 'HOME': '/home/heu401', 'USERNAME': 'heu401', 'IM_CONFIG_PHASE': '1', 'LANG': 'en_US.UTF-8', 'ROS_ETC_DIR': '/opt/ros/noetic/etc/ros', 'TIANRACER_LIDAR_IP': '192.168.198.2', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'VTE_VERSION': '6003', 'CMAKE_PREFIX_PATH': '/home/heu401/nav_robot_car/devel:/opt/ros/noetic', 'TIANRACER_VIDEO_DEVICE': 'none', 'INVOCATION_ID': '9fd0238f00df455488f82d76d5838afd', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'MANAGERPID': '1695', 'TIANRACER_BRIDGE': 'disabled', 'GJS_DEBUG_OUTPUT': 'stderr', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'TIANRACER_BASE_PORT': '/dev/tianbot_racecar', 'XDG_SESSION_CLASS': 'user', 'PYTHONPATH': '/opt/ros/noetic/lib/python3/dist-packages', 'TERM': 'xterm-256color', 'TIANRACER_GPS': 'none', '_CE_CONDA': '', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'heu401', 'CONDA_SHLVL': '0', 'ROS_HOME': '/home/heu401/nav_robot_dog/.ros\r', 'TIANRACER_LIDAR': 'rplidar_a2', 'DISPLAY': ':0', 'SHLVL': '1', 'ROS_MASTER_URI': 'http://localhost:11311', 'QT_IM_MODULE': 'ibus', 'TIANRACER_JOY_MODE': 'dji_dt7', 'CONDA_PYTHON_EXE': '/home/heu401/miniconda2/bin/python', 'LD_LIBRARY_PATH': '/home/heu401/nav_robot_car/devel/lib:/opt/ros/noetic/lib', 'XDG_RUNTIME_DIR': '/run/user/1000', 'JOURNAL_STREAM': '8:59472', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PATH': '/opt/ros/noetic/bin:/home/heu401/miniconda2/condabin:/home/heu401/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/heu401/.fishros/bin', 'TIANRACER_LIDAR_PORT': '/dev/tianbot_rplidar', 'GDMSESSION': 'ubuntu', 'TIANRACER_RGBD_CAMERA': 'none', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'TIANRACER_BASE': 'compact', 'TIANRACER_BASE_BAUDRATE': '460800', 'ROS_ROOT': '/opt/ros/noetic/share/ros', 'ROS_DISTRO': 'noetic', 'OLDPWD': '/home/heu401/nav_robot_car/src', '_': '/opt/ros/noetic/bin/roslaunch', 'ROS_LOG_FILENAME': '/home/heu401/nav_robot_dog/.ros\r/log/bbb7d37a-52d5-11f1-bb0a-0b47ea5323fc/roslaunch-ubuntu-648651.log'})
+[roslaunch][INFO] 2026-05-18 09:22:15,770: starting in server mode
+[roslaunch.parent][INFO] 2026-05-18 09:22:15,771: starting roslaunch parent run
+[roslaunch][INFO] 2026-05-18 09:22:15,774: loading roscore config file /opt/ros/noetic/etc/ros/roscore.xml
+[roslaunch][INFO] 2026-05-18 09:22:16,353: Added core node of type [rosout/rosout] in namespace [/]
+[roslaunch.config][INFO] 2026-05-18 09:22:16,354: loading config file /home/heu401/nav_robot_car/src/go2_nav_ros1/launch/fake_bringup.launch
+[roslaunch][INFO] 2026-05-18 09:22:16,359: Added node of type [tf2_ros/static_transform_publisher] in namespace [/]
+[roslaunch][INFO] 2026-05-18 09:22:16,360: Added node of type [go2_nav_ros1/fake_go2_base.py] in namespace [/]
+[roslaunch][INFO] 2026-05-18 09:22:16,361: Added node of type [go2_nav_ros1/fake_laser_scan.py] in namespace [/]
+[roslaunch][INFO] 2026-05-18 09:22:16,361: ... selected machine [] for node of type [tf2_ros/static_transform_publisher]
+[roslaunch][INFO] 2026-05-18 09:22:16,361: ... selected machine [] for node of type [go2_nav_ros1/fake_go2_base.py]
+[roslaunch][INFO] 2026-05-18 09:22:16,361: ... selected machine [] for node of type [go2_nav_ros1/fake_laser_scan.py]
+[roslaunch.pmon][INFO] 2026-05-18 09:22:16,379: start_process_monitor: creating ProcessMonitor
+[roslaunch.pmon][INFO] 2026-05-18 09:22:16,381: created process monitor <ProcessMonitor(ProcessMonitor-1, initial daemon)>
+[roslaunch.pmon][INFO] 2026-05-18 09:22:16,382: start_process_monitor: ProcessMonitor started
+[roslaunch.parent][INFO] 2026-05-18 09:22:16,382: starting parent XML-RPC server
+[roslaunch.server][INFO] 2026-05-18 09:22:16,382: starting roslaunch XML-RPC server
+[roslaunch.server][INFO] 2026-05-18 09:22:16,382: waiting for roslaunch XML-RPC server to initialize
+[xmlrpc][INFO] 2026-05-18 09:22:16,387: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-18 09:22:16,388: Started XML-RPC server [http://ubuntu:45793/]
+[xmlrpc][INFO] 2026-05-18 09:22:16,388: xml rpc node: starting XML-RPC server
+[roslaunch][INFO] 2026-05-18 09:22:16,410: started roslaunch server http://ubuntu:45793/
+[roslaunch.parent][INFO] 2026-05-18 09:22:16,411: ... parent XML-RPC server started
+[roslaunch][INFO] 2026-05-18 09:22:16,412: master.is_running[http://localhost:11311]
+[roslaunch][INFO] 2026-05-18 09:22:16,423: master.is_running[http://localhost:11311]
+[roslaunch][INFO] 2026-05-18 09:22:16,436: ROS_MASTER_URI=http://localhost:11311
+[roslaunch][ERROR] 2026-05-18 09:22:16,460: RLException: run_id on parameter server does not match declared run_id: bb75defc-52d5-11f1-bb0a-0b47ea5323fc vs bbb7d37a-52d5-11f1-bb0a-0b47ea5323fc
+[roslaunch][ERROR] 2026-05-18 09:22:16,460: The traceback for the exception was written to the log file
+[roslaunch][ERROR] 2026-05-18 09:22:16,460: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/__init__.py", line 347, in main
+    p.start()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/parent.py", line 316, in start
+    self.runner.launch()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/launch.py", line 676, in launch
+    self._setup()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/launch.py", line 651, in _setup
+    launched = self._launch_master()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/launch.py", line 441, in _launch_master
+    self._check_and_set_run_id(param_server, self.run_id)
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/launch.py", line 474, in _check_and_set_run_id
+    raise RLException("run_id on parameter server does not match declared run_id: %s vs %s"%(val, run_id))
+roslaunch.core.RLException: run_id on parameter server does not match declared run_id: bb75defc-52d5-11f1-bb0a-0b47ea5323fc vs bbb7d37a-52d5-11f1-bb0a-0b47ea5323fc
+
+[rospy.core][INFO] 2026-05-18 09:22:16,461: signal_shutdown [atexit]

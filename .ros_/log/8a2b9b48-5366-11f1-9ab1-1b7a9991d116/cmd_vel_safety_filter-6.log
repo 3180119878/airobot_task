@@ -1,0 +1,50 @@
+[rospy.client][INFO] 2026-05-19 02:45:39,714: init_node, name[/cmd_vel_safety_filter], pid[701616]
+[xmlrpc][INFO] 2026-05-19 02:45:39,724: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:45:39,724: Started XML-RPC server [http://ubuntu:39973/]
+[rospy.init][INFO] 2026-05-19 02:45:39,724: ROS Slave URI: [http://ubuntu:39973/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:45:39,724: _ready: http://ubuntu:39973/
+[rospy.registration][INFO] 2026-05-19 02:45:39,730: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-19 02:45:39,731: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-19 02:45:39,825: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:45:39,825: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:45:39,836: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:45:39,837: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-19 02:45:39,874: cmd_vel safety filter: /cmd_vel_nav -> /cmd_vel
+[rospy.internal][INFO] 2026-05-19 02:45:39,877: topic[/cmd_vel_nav] adding connection to [http://ubuntu:37739/], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:39,967: topic[/cmd_vel] adding connection to [/fake_go2_base], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:40,090: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,246: topic[/cmd_vel] adding connection to [/fake_go2_base], count 1
+[rospy.internal][INFO] 2026-05-19 02:45:41,246: topic[/cmd_vel] removing connection to /fake_go2_base
+[rospy.internal][INFO] 2026-05-19 02:47:48,627: topic[/cmd_vel_nav] removing connection to http://ubuntu:37739/
+[rospy.internal][INFO] 2026-05-19 02:47:48,947: topic[/cmd_vel_nav] adding connection to [http://ubuntu:36737/], count 0
+[rospy.impl.masterslave][INFO] 2026-05-19 02:47:49,233: external shutdown request from [/master]: [/cmd_vel_safety_filter] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:47:49,233: signal_shutdown [external shutdown request from [/master]: [[/cmd_vel_safety_filter] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:47:49,236: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-19 02:47:49,236: topic[/cmd_vel] removing connection to /fake_go2_base
+[rospy.internal][INFO] 2026-05-19 02:47:49,237: topic[/cmd_vel_nav] removing connection to http://ubuntu:36737/
+[rospy.core][INFO] 2026-05-19 02:47:49,523: signal_shutdown [atexit]
+[rospy.client][INFO] 2026-05-19 02:49:45,107: init_node, name[/cmd_vel_safety_filter], pid[702174]
+[xmlrpc][INFO] 2026-05-19 02:49:45,111: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:49:45,117: Started XML-RPC server [http://ubuntu:40021/]
+[rospy.init][INFO] 2026-05-19 02:49:45,117: ROS Slave URI: [http://ubuntu:40021/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:49:45,117: _ready: http://ubuntu:40021/
+[xmlrpc][INFO] 2026-05-19 02:49:45,125: xml rpc node: starting XML-RPC server
+[rospy.registration][INFO] 2026-05-19 02:49:45,126: Registering with master node http://localhost:11311
+[rospy.init][INFO] 2026-05-19 02:49:45,218: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:49:45,218: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:49:45,232: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:49:45,234: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-19 02:49:45,297: cmd_vel safety filter: /cmd_vel_nav -> /cmd_vel
+[rospy.internal][INFO] 2026-05-19 02:49:45,309: topic[/cmd_vel_nav] adding connection to [http://ubuntu:43207/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:45,406: topic[/cmd_vel] adding connection to [/fake_go2_base], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:45,489: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:51:47,486: topic[/cmd_vel] adding connection to [/fake_go2_base], count 1
+[rospy.internal][INFO] 2026-05-19 02:51:47,486: topic[/cmd_vel] removing connection to /fake_go2_base
+[rospy.internal][INFO] 2026-05-19 02:51:49,396: topic[/cmd_vel_nav] removing connection to http://ubuntu:43207/
+[rospy.internal][INFO] 2026-05-19 02:51:49,491: topic[/cmd_vel_nav] adding connection to [http://ubuntu:45165/], count 0
+[rospy.impl.masterslave][INFO] 2026-05-19 02:51:49,947: external shutdown request from [/master]: [/cmd_vel_safety_filter] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:51:49,947: signal_shutdown [external shutdown request from [/master]: [[/cmd_vel_safety_filter] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:51:49,948: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-19 02:51:49,953: topic[/cmd_vel] removing connection to /fake_go2_base
+[rospy.internal][INFO] 2026-05-19 02:51:49,954: topic[/cmd_vel_nav] removing connection to http://ubuntu:45165/
+[rospy.core][INFO] 2026-05-19 02:51:50,440: signal_shutdown [atexit]

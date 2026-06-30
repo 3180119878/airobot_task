@@ -1,0 +1,4 @@
+[0m[ INFO] [1778892071.340950122]: Connected to master at [localhost:11311][0m
+logging to /home/heu401/nav_robot_dog/.ros/log/eeb13a90-50bf-11f1-92a1-fd6d4f37a3fd/rosout.log
+re-publishing aggregated messages to /rosout_agg
+subscribed to /rosout

@@ -1,0 +1,100 @@
+<launch>
+  <arg name="gui" default="true" />
+  <arg name="debug" default="false"/>
+  <arg name="verbose" default="false"/>
+  <arg name="world_name" default="$(find go2_nav_ros1)/worlds/robocup_home.world"/>
+  
+  <arg name="paused" default="false"/>
+  <arg name="use_sim_time" default="true"/>
+  <arg name="gui_server_only" default="false"/>
+  <arg name="recording" default="false"/>
+  <arg name="headless" default="false"/>
+  
+  <arg name="model_name" default="go2_gazebo"/>
+  <arg name="spawn_x" default="0.0"/>
+  <arg name="spawn_y" default="0.0"/>
+  <arg name="spawn_z" default="0.38"/>
+
+  <arg name="cmd_topic" default="/cmd_vel"/>
+  <arg name="odom_topic" default="/odom"/>
+  <arg name="odom_frame" default="odom"/>
+  <arg name="base_frame" default="base_footprint"/>
+
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_name)"/>
+    <arg name="paused" value="$(arg paused)"/>
+    <arg name="use_sim_time" value="$(arg use_sim_time)"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="headless" value="$(arg headless)"/>
+    <arg name="recording" value="$(arg recording)"/>
+    <arg name="debug" value="$(arg debug)"/>
+    <arg name="verbose" value="$(arg verbose)"/>
+  </include>
+
+  <!-- Furniture models (robocup_home.world scene) [static: immovable] -->
+  <node name="bed" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/bed.model -x 5.0 -y -3.9 -z 0 -Y 3.14159 -urdf -model bed"/>
+  <node name="sofa" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/sofa.model -x -1.0 -y -3.9 -z 0 -Y 1.57 -urdf -model sofa"/>
+  <node name="tea_table" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/tea_table.model -x -2.1 -y -2.2 -z 0 -Y 1.57 -urdf -model tea_table"/>
+  <node name="bookshelft" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/bookshelft.model -x 2.0 -y -0.55 -z 0 -Y -1.57 -urdf -model bookshelft"/>
+  <node name="kitchen_table" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/table.model -x -3.5 -y 3.7 -z 0 -Y 1.57 -urdf -model kitchen_table"/>
+  <node name="cupboard_0" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/cupboard.model -x -2.0 -y 0.7 -z 0 -Y 1.57 -urdf -model cupboard_0"/>
+  <node name="cupboard_1" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/cupboard.model -x -1.3 -y 3.7 -z 0 -Y -1.57 -urdf -model cupboard_1"/>
+  <node name="dinning_table_0" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/table.model -x 1.5 -y 1.5 -z 0 -Y 1.57 -urdf -model dinning_table_0"/>
+  <node name="dinning_table_1" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/table.model -x 1.5 -y 2.0 -z 0 -Y 1.57 -urdf -model dinning_table_1"/>
+  <node name="dinning_table_2" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/table.model -x 2.7 -y 1.5 -z 0 -Y 1.57 -urdf -model dinning_table_2"/>
+  <node name="dinning_table_3" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/table.model -x 2.7 -y 2.0 -z 0 -Y 1.57 -urdf -model dinning_table_3"/>
+  <node name="chair_0" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/chair.model -x 1.5 -y 1.2 -z 0 -Y 1.57 -urdf -model chair_0"/>
+  <node name="chair_1" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/chair.model -x 1.5 -y 2.3 -z 0 -Y -1.57 -urdf -model chair_1"/>
+  <node name="chair_2" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/chair.model -x 2.7 -y 1.2 -z 0 -Y 1.57 -urdf -model chair_2"/>
+  <node name="chair_3" pkg="gazebo_ros" type="spawn_model"
+        args="-file $(find go2_nav_ros1)/models/chair.model -x 2.7 -y 2.3 -z 0 -Y -1.57 -urdf -model chair_3"/>
+
+  <param name="robot_description"
+         command="$(find xacro)/xacro $(find go2_nav_ros1)/urdf/go2_robot.urdf.xacro DEBUG:=false"/>
+
+  <node name="spawn_go2" pkg="gazebo_ros" type="spawn_model"
+        args="-urdf -x $(arg spawn_x) -y $(arg spawn_y) -z $(arg spawn_z) -model $(arg model_name) -param robot_description"
+        output="screen"/>
+
+  <rosparam file="$(find go2_nav_ros1)/config/robot_control.yaml" command="load"/>
+
+  <node pkg="controller_manager" type="spawner" name="controller_spawner"
+        respawn="false" output="screen" ns="/$(arg model_name)"
+        args="joint_state_controller
+              FL_hip_controller FL_thigh_controller FL_calf_controller
+              FR_hip_controller FR_thigh_controller FR_calf_controller
+              RL_hip_controller RL_thigh_controller RL_calf_controller
+              RR_hip_controller RR_thigh_controller RR_calf_controller"/>
+
+  <node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher">
+    <param name="publish_frequency" value="50.0"/>
+    <remap from="/joint_states" to="/$(arg model_name)/joint_states"/>
+  </node>
+
+  <node pkg="go2_nav_ros1" type="gazebo_go2_base.py" name="gazebo_go2_base" output="screen">
+    <param name="cmd_topic" value="$(arg cmd_topic)"/>
+    <param name="odom_topic" value="$(arg odom_topic)"/>
+    <param name="odom_frame" value="$(arg odom_frame)"/>
+    <param name="base_frame" value="$(arg base_frame)"/>
+    <param name="model_name" value="$(arg model_name)"/>
+    <param name="model_z" value="$(arg spawn_z)"/>
+    <param name="publish_tf" value="true"/>
+    <param name="initial_x" value="$(arg spawn_x)"/>
+    <param name="initial_y" value="$(arg spawn_y)"/>
+    <param name="initial_yaw" value="0.0"/>
+  </node>
+</launch>

@@ -1,0 +1,76 @@
+[rospy.client][INFO] 2026-05-19 02:45:41,093: init_node, name[/fake_go2_base], pid[701700]
+[xmlrpc][INFO] 2026-05-19 02:45:41,101: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:45:41,101: Started XML-RPC server [http://ubuntu:44235/]
+[rospy.init][INFO] 2026-05-19 02:45:41,102: ROS Slave URI: [http://ubuntu:44235/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:45:41,106: _ready: http://ubuntu:44235/
+[rospy.registration][INFO] 2026-05-19 02:45:41,111: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-19 02:45:41,111: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-19 02:45:41,207: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:45:41,207: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:45:41,215: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:45:41,216: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-19 02:45:41,230: fake_go2_base listening on /cmd_vel and publishing /odom
+[rospy.internal][INFO] 2026-05-19 02:45:41,235: topic[/cmd_vel] adding connection to [http://ubuntu:39973/], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,370: topic[/tf] adding connection to [/fake_laser_scan], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,457: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,485: topic[/tf] adding connection to [/amcl], count 1
+[rospy.internal][INFO] 2026-05-19 02:45:41,486: topic[/tf] adding connection to [/move_base], count 2
+[rospy.internal][INFO] 2026-05-19 02:45:41,488: topic[/odom] adding connection to [/move_base], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,531: topic[/tf] removing connection to /fake_laser_scan
+[rospy.internal][INFO] 2026-05-19 02:45:41,554: topic[/tf] adding connection to [/fake_laser_scan], count 2
+[rospy.internal][INFO] 2026-05-19 02:47:48,271: topic[/tf] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:47:48,497: topic[/tf] adding connection to [/amcl], count 2
+[rospy.internal][INFO] 2026-05-19 02:47:48,651: topic[/tf] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:47:48,671: topic[/odom] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:47:48,756: topic[/tf] adding connection to [/move_base], count 2
+[rospy.internal][INFO] 2026-05-19 02:47:49,241: topic[/cmd_vel] removing connection to http://ubuntu:39973/
+[rospy.internal][INFO] 2026-05-19 02:47:49,275: topic[/cmd_vel] adding connection to [http://ubuntu:37747/], count 0
+[rospy.internal][INFO] 2026-05-19 02:47:50,291: topic[/tf] removing connection to /fake_laser_scan
+[rospy.internal][INFO] 2026-05-19 02:47:50,297: topic[/tf] adding connection to [/fake_laser_scan], count 2
+[rospy.internal][INFO] 2026-05-19 02:47:50,496: topic[/odom] adding connection to [/move_base], count 0
+[rospy.impl.masterslave][INFO] 2026-05-19 02:47:50,956: external shutdown request from [/master]: [/fake_go2_base] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:47:50,956: signal_shutdown [external shutdown request from [/master]: [[/fake_go2_base] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:47:50,959: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-19 02:47:50,960: topic[/odom] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:47:50,960: topic[/tf] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:47:50,960: topic[/tf] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:47:50,961: topic[/tf] removing connection to /fake_laser_scan
+[rospy.internal][INFO] 2026-05-19 02:47:50,961: topic[/cmd_vel] removing connection to http://ubuntu:37747/
+[rospy.core][INFO] 2026-05-19 02:47:51,380: signal_shutdown [atexit]
+[rospy.client][INFO] 2026-05-19 02:49:42,977: init_node, name[/fake_go2_base], pid[702092]
+[xmlrpc][INFO] 2026-05-19 02:49:42,987: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:49:42,988: Started XML-RPC server [http://ubuntu:46505/]
+[rospy.init][INFO] 2026-05-19 02:49:42,990: ROS Slave URI: [http://ubuntu:46505/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:49:42,991: _ready: http://ubuntu:46505/
+[rospy.registration][INFO] 2026-05-19 02:49:42,996: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-19 02:49:42,998: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-19 02:49:43,091: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:49:43,091: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:49:43,102: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:49:43,104: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-19 02:49:43,136: fake_go2_base listening on /cmd_vel and publishing /odom
+[rospy.internal][INFO] 2026-05-19 02:49:43,152: topic[/cmd_vel] adding connection to [http://ubuntu:37747/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:43,223: topic[/tf] adding connection to [/fake_laser_scan], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:43,367: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:43,372: topic[/tf] adding connection to [/amcl], count 1
+[rospy.internal][INFO] 2026-05-19 02:49:43,375: topic[/odom] adding connection to [/move_base], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:43,380: topic[/tf] adding connection to [/move_base], count 2
+[rospy.internal][INFO] 2026-05-19 02:49:43,937: topic[/tf] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:49:44,176: topic[/tf] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:49:44,196: topic[/odom] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:49:44,275: topic[/tf] adding connection to [/move_base], count 1
+[rospy.internal][INFO] 2026-05-19 02:49:44,561: topic[/tf] adding connection to [/amcl], count 2
+[rospy.internal][INFO] 2026-05-19 02:49:44,651: topic[/tf] adding connection to [/fake_laser_scan], count 3
+[rospy.internal][INFO] 2026-05-19 02:49:44,651: topic[/tf] removing connection to /fake_laser_scan
+[rospy.internal][INFO] 2026-05-19 02:49:45,099: topic[/odom] adding connection to [/move_base], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:45,289: topic[/cmd_vel] removing connection to http://ubuntu:37747/
+[rospy.internal][INFO] 2026-05-19 02:49:45,402: topic[/cmd_vel] adding connection to [http://ubuntu:40021/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:45,776: topic[/tf] removing connection to /fake_laser_scan
+[rospy.impl.masterslave][INFO] 2026-05-19 02:51:47,486: external shutdown request from [/master]: [/fake_go2_base] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:51:47,486: signal_shutdown [external shutdown request from [/master]: [[/fake_go2_base] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:51:47,487: topic[/cmd_vel] removing connection to http://ubuntu:40021/
+[rospy.internal][INFO] 2026-05-19 02:51:47,487: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-19 02:51:47,487: topic[/odom] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:51:47,487: topic[/tf] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:51:47,488: topic[/tf] removing connection to /amcl
+[rospy.core][INFO] 2026-05-19 02:51:47,773: signal_shutdown [atexit]

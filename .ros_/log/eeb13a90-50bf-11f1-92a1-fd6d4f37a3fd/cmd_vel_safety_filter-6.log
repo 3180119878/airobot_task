@@ -1,0 +1,27 @@
+[rospy.client][INFO] 2026-05-15 17:41:12,443: init_node, name[/cmd_vel_safety_filter], pid[7339]
+[xmlrpc][INFO] 2026-05-15 17:41:12,446: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-15 17:41:12,447: Started XML-RPC server [http://ubuntu:33291/]
+[rospy.init][INFO] 2026-05-15 17:41:12,447: ROS Slave URI: [http://ubuntu:33291/]
+[rospy.impl.masterslave][INFO] 2026-05-15 17:41:12,447: _ready: http://ubuntu:33291/
+[rospy.registration][INFO] 2026-05-15 17:41:12,454: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-15 17:41:12,454: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-15 17:41:12,548: registered with master
+[rospy.rosout][INFO] 2026-05-15 17:41:12,548: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-15 17:41:12,551: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-15 17:41:12,552: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-15 17:41:12,559: cmd_vel safety filter: /cmd_vel_nav -> /cmd_vel
+[rospy.internal][INFO] 2026-05-15 17:41:12,563: topic[/cmd_vel_nav] adding connection to [http://ubuntu:40957/], count 0
+[rospy.internal][INFO] 2026-05-15 17:41:12,786: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-15 17:43:47,405: topic[/cmd_vel] adding connection to [/fake_go2_base], count 0
+[rospy.internal][INFO] 2026-05-15 17:44:21,017: topic[/cmd_vel_nav] removing connection to http://ubuntu:40957/
+[rospy.internal][INFO] 2026-05-15 17:44:21,350: topic[/cmd_vel_nav] adding connection to [http://ubuntu:45731/], count 0
+[rospy.impl.masterslave][ERROR] 2026-05-15 17:44:21,553: Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rospy/impl/masterslave.py", line 146, in validated_f
+    retval = f(*newArgs, **kwds)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rospy/impl/masterslave.py", line 362, in shutdown
+    print("shutdown request: %s"%msg)
+OSError: [Errno 5] Input/output error
+
+[rospy.internal][INFO] 2026-05-15 17:44:21,841: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-15 17:49:20,610: topic[/cmd_vel] removing connection to /fake_go2_base
+[rospy.internal][INFO] 2026-05-15 17:49:33,839: topic[/cmd_vel_nav] removing connection to http://ubuntu:45731/

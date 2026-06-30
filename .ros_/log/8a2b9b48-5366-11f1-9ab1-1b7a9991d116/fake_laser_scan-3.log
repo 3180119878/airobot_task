@@ -1,0 +1,99 @@
+[rospy.client][INFO] 2026-05-19 02:45:41,383: init_node, name[/fake_laser_scan], pid[701701]
+[xmlrpc][INFO] 2026-05-19 02:45:41,383: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:45:41,383: Started XML-RPC server [http://ubuntu:43611/]
+[rospy.init][INFO] 2026-05-19 02:45:41,384: ROS Slave URI: [http://ubuntu:43611/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:45:41,384: _ready: http://ubuntu:43611/
+[rospy.registration][INFO] 2026-05-19 02:45:41,384: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-19 02:45:41,384: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-19 02:45:41,484: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:45:41,484: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:45:41,490: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:45:41,492: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rospy.internal][INFO] 2026-05-19 02:45:41,532: topic[/tf] adding connection to [http://ubuntu:39187/], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,533: topic[/tf] adding connection to [http://ubuntu:38535/], count 1
+[rosout][INFO] 2026-05-19 02:45:41,537: fake_laser_scan raycasting against /map on /scan
+[rospy.internal][INFO] 2026-05-19 02:45:41,546: topic[/tf_static] adding connection to [http://ubuntu:39187/], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,549: topic[/tf_static] adding connection to [http://ubuntu:36579/], count 1
+[rospy.internal][INFO] 2026-05-19 02:45:41,550: topic[/tf] adding connection to [http://ubuntu:44235/], count 2
+[rospy.internal][INFO] 2026-05-19 02:45:41,556: topic[/tf_static] adding connection to [http://ubuntu:37141/], count 2
+[rospy.internal][INFO] 2026-05-19 02:45:41,556: topic[/map] adding connection to [http://ubuntu:38455/], count 0
+[rosout][INFO] 2026-05-19 02:45:41,863: fake_laser_scan: received map 4000x4000 @ 0.050 m/pix
+[rospy.internal][INFO] 2026-05-19 02:45:41,878: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,878: topic[/scan] adding connection to [/amcl], count 0
+[rospy.internal][INFO] 2026-05-19 02:45:41,879: topic[/scan] adding connection to [/move_base], count 1
+[rospy.internal][INFO] 2026-05-19 02:47:48,220: topic[/tf_static] removing connection to http://ubuntu:36579/
+[rospy.internal][INFO] 2026-05-19 02:47:48,232: topic[/tf_static] removing connection to http://ubuntu:39187/
+[rospy.internal][INFO] 2026-05-19 02:47:48,232: topic[/tf] removing connection to http://ubuntu:39187/
+[rospy.internal][INFO] 2026-05-19 02:47:48,237: topic[/tf_static] adding connection to [http://ubuntu:40697/], count 1
+[rospy.internal][INFO] 2026-05-19 02:47:48,261: topic[/tf] removing connection to http://ubuntu:38535/
+[rospy.internal][INFO] 2026-05-19 02:47:48,270: topic[/scan] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:47:48,350: topic[/tf] adding connection to [http://ubuntu:35861/], count 1
+[rospy.internal][INFO] 2026-05-19 02:47:48,503: topic[/scan] adding connection to [/amcl], count 1
+[rospy.internal][INFO] 2026-05-19 02:47:48,524: topic[/map] removing connection to http://ubuntu:38455/
+[rospy.internal][INFO] 2026-05-19 02:47:48,646: topic[/map] adding connection to [http://ubuntu:41607/], count 0
+[rospy.internal][INFO] 2026-05-19 02:47:48,715: topic[/scan] removing connection to /move_base
+[rosout][INFO] 2026-05-19 02:47:49,785: fake_laser_scan: received map 4000x4000 @ 0.050 m/pix
+[rospy.internal][INFO] 2026-05-19 02:47:49,882: topic[/tf_static] removing connection to http://ubuntu:37141/
+[rospy.internal][INFO] 2026-05-19 02:47:49,908: topic[/tf_static] adding connection to [http://ubuntu:41309/], count 1
+[rospy.internal][INFO] 2026-05-19 02:47:50,174: topic[/scan] adding connection to [/move_base], count 1
+[rospy.impl.masterslave][INFO] 2026-05-19 02:47:50,188: external shutdown request from [/master]: [/fake_laser_scan] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:47:50,188: signal_shutdown [external shutdown request from [/master]: [[/fake_laser_scan] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:47:50,227: topic[/rosout] removing connection to /rosout
+[rospy.internal][INFO] 2026-05-19 02:47:50,256: topic[/scan] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:47:50,256: topic[/scan] removing connection to /move_base
+[rospy.internal][INFO] 2026-05-19 02:47:50,269: topic[/tf] removing connection to http://ubuntu:44235/
+[rospy.internal][INFO] 2026-05-19 02:47:50,269: topic[/tf] removing connection to http://ubuntu:44235/
+[rospy.internal][INFO] 2026-05-19 02:47:50,270: topic[/tf] removing connection to http://ubuntu:35861/
+[rospy.internal][INFO] 2026-05-19 02:47:50,270: topic[/tf_static] removing connection to http://ubuntu:40697/
+[rospy.internal][INFO] 2026-05-19 02:47:50,609: topic[/tf_static] removing connection to http://ubuntu:41309/
+[rospy.internal][INFO] 2026-05-19 02:47:50,609: topic[/map] removing connection to http://ubuntu:41607/
+[rospy.core][INFO] 2026-05-19 02:47:51,108: signal_shutdown [atexit]
+[rospy.client][INFO] 2026-05-19 02:49:44,417: init_node, name[/fake_laser_scan], pid[702098]
+[xmlrpc][INFO] 2026-05-19 02:49:44,430: XML-RPC server binding to 0.0.0.0:0
+[xmlrpc][INFO] 2026-05-19 02:49:44,431: Started XML-RPC server [http://ubuntu:34081/]
+[rospy.init][INFO] 2026-05-19 02:49:44,431: ROS Slave URI: [http://ubuntu:34081/]
+[rospy.impl.masterslave][INFO] 2026-05-19 02:49:44,432: _ready: http://ubuntu:34081/
+[rospy.registration][INFO] 2026-05-19 02:49:44,433: Registering with master node http://localhost:11311
+[xmlrpc][INFO] 2026-05-19 02:49:44,434: xml rpc node: starting XML-RPC server
+[rospy.init][INFO] 2026-05-19 02:49:44,532: registered with master
+[rospy.rosout][INFO] 2026-05-19 02:49:44,533: initializing /rosout core topic
+[rospy.rosout][INFO] 2026-05-19 02:49:44,542: connected to core topic /rosout
+[rospy.simtime][INFO] 2026-05-19 02:49:44,550: /use_sim_time is not set, will not subscribe to simulated time [/clock] topic
+[rosout][INFO] 2026-05-19 02:49:44,617: fake_laser_scan raycasting against /map on /scan
+[rospy.internal][INFO] 2026-05-19 02:49:44,628: topic[/tf] adding connection to [http://ubuntu:46505/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:44,632: topic[/tf] adding connection to [http://ubuntu:44395/], count 1
+[rospy.internal][INFO] 2026-05-19 02:49:44,650: topic[/tf] adding connection to [http://ubuntu:45249/], count 2
+[rospy.internal][INFO] 2026-05-19 02:49:44,659: topic[/map] adding connection to [http://ubuntu:34305/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:44,665: topic[/tf_static] adding connection to [http://ubuntu:39461/], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:44,680: topic[/tf_static] adding connection to [http://ubuntu:44395/], count 1
+[rospy.internal][INFO] 2026-05-19 02:49:44,685: topic[/tf_static] adding connection to [http://ubuntu:35135/], count 2
+[rospy.internal][INFO] 2026-05-19 02:49:44,792: topic[/rosout] adding connection to [/rosout], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:44,893: topic[/scan] adding connection to [/amcl], count 0
+[rospy.internal][INFO] 2026-05-19 02:49:45,645: topic[/rosout] removing connection to /rosout
+[rospy.impl.masterslave][INFO] 2026-05-19 02:49:45,646: external shutdown request from [/master]: [/fake_laser_scan] Reason: new node registered with same name
+[rospy.core][INFO] 2026-05-19 02:49:45,646: signal_shutdown [external shutdown request from [/master]: [[/fake_laser_scan] Reason: new node registered with same name]]
+[rospy.internal][INFO] 2026-05-19 02:49:45,752: topic[/scan] removing connection to /amcl
+[rospy.internal][INFO] 2026-05-19 02:49:45,753: topic[/scan] adding connection to [/move_base], count 0
+[rospy.internal][ERROR] 2026-05-19 02:49:45,766: ERROR: Race condition failure adding connection to closed subscriber
+If you run into this please comment on https://github.com/ros/ros_comm/issues/544
+[rospy.internal][INFO] 2026-05-19 02:49:45,766: topic[/tf] removing connection to http://ubuntu:46505/
+[rospy.rosout][ERROR] 2026-05-19 02:49:45,766: Unable to report rosout: publish() to a closed topic
+Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/rospy/impl/rosout.py", line 100, in _rosout
+    _rosout_pub.publish(l)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rospy/topics.py", line 882, in publish
+    self.impl.publish(data)
+  File "/opt/ros/noetic/lib/python3/dist-packages/rospy/topics.py", line 1041, in publish
+    raise ROSException("publish() to a closed topic")
+rospy.exceptions.ROSException: publish() to a closed topic
+
+[rosout][INFO] 2026-05-19 02:49:45,753: fake_laser_scan: received map 4000x4000 @ 0.050 m/pix
+[rospy.internal][INFO] 2026-05-19 02:49:45,767: topic[/tf] removing connection to http://ubuntu:44395/
+[rospy.internal][INFO] 2026-05-19 02:49:45,769: topic[/tf] removing connection to http://ubuntu:45249/
+[rospy.internal][INFO] 2026-05-19 02:49:45,769: topic[/tf_static] removing connection to http://ubuntu:39461/
+[rospy.internal][INFO] 2026-05-19 02:49:45,769: topic[/tf_static] removing connection to http://ubuntu:44395/
+[rospy.internal][INFO] 2026-05-19 02:49:45,766: topic[/tf] removing connection to http://ubuntu:46505/
+[rospy.internal][INFO] 2026-05-19 02:49:45,772: topic[/tf_static] removing connection to http://ubuntu:44395/
+[rospy.internal][INFO] 2026-05-19 02:49:45,773: topic[/tf_static] removing connection to http://ubuntu:35135/
+[rospy.internal][INFO] 2026-05-19 02:49:45,773: topic[/map] removing connection to http://ubuntu:34305/
+[rospy.core][INFO] 2026-05-19 02:49:45,798: signal_shutdown [atexit]
